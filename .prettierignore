@@ -1,0 +1,4 @@
+.next/
+coverage/
+node_modules/
+docs/DEVRECALL_IMPLEMENTATION_PLAN.md

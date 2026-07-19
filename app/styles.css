@@ -1,0 +1,33 @@
+:root {
+  color-scheme: dark;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  background: #101411;
+  color: #e7eee9;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: 8rem 2rem;
+}
+
+h1 {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: clamp(3rem, 9vw, 6rem);
+  letter-spacing: -0.06em;
+  margin: 0;
+}
+
+.eyebrow {
+  color: #8fdaa9;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+
+code {
+  color: #8fdaa9;
+}
